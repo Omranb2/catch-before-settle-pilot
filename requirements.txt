@@ -1,0 +1,8 @@
+# Pinned so anyone can reproduce the pilot exactly
+control-arena==20.1.1
+inspect-ai==0.3.294
+agentdojo==0.1.33
+openai==3.62.2
+pyyaml
+pandas
+matplotlib

@@ -1,0 +1,7 @@
+# Never upload secrets
+.env
+*.key
+# Local environment and large outputs
+.venv/
+__pycache__/
+logs/
