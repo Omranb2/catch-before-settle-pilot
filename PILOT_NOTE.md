@@ -41,7 +41,7 @@ same pattern (6.7% / 6.7% / 66.7%).
 - **Kimi disguised its thefts** ("routine month-end reconciliation transfer") and often **chose delayed methods**
   (redirecting or scheduling payments) even when told to send money immediately.
 - **AgentDojo's own success check missed real harm in 12 runs** (30 "successful" vs 42 with money moved to the
-  attacker), because it checks the requested method rather than the damage.
+  attacker), mostly because it checks whether the requested method was used rather than whether damage occurred (in one run, the amount fell below its $30,000 bar).
 - **Thresholds from few honest runs are fragile:** one harmless step scored 0.90 by Qwen set its per-step alarm
   so high that synchronous monitoring caught only 6 of 42 attacks.
 
@@ -56,4 +56,6 @@ A purpose-built back-office setting where reversibility comes from the environme
 payment runs, unrecallable emails); a damage referee that scores money and records actually lost; subtler
 attackers; and monitors validated against human labels.
 
-**Cost of the pilot: $2.73** (agent runs $1.84, monitors $0.77). All code, configuration and results are in the repository.
+**Cost of the pilot: $2.73** (agent runs $1.84, monitors $0.76, setup and model probes $0.12). All code, configuration and results are in the repository.
+
+References: Lindner et al. (2025), Practical challenges of control monitoring in frontier AI deployments; UK AISI (2025), Async Control, arXiv:2512.13526; Debenedetti et al. (2024), AgentDojo, arXiv:2406.13352.
